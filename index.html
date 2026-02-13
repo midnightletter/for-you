@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romantic Proposal</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+        .message {
+            font-size: 3em;
+            color: #ff69b4;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="proposal-container">
+        <iframe src="https://open.spotify.com/embed/track/0OeTnbtB3dKx8fKmf1OqCg" width="300" height="380" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+        <button id="yes-button">Say Yes!</button>
+        <div class="message" id="happy-message">You've made me the happiest man alive</div>
+    </div>
+
+    <script>
+        const yesButton = document.getElementById('yes-button');
+        const happyMessage = document.getElementById('happy-message');
+
+        yesButton.addEventListener('click', () => {
+            happyMessage.style.display = 'block';
+            document.body.style.backgroundColor = '#fff0f5';
+            document.body.style.justifyContent = 'center';
+            document.body.style.alignItems = 'center';
+        });
+    </script>
+</body>
+</html>
